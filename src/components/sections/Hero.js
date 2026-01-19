@@ -19,7 +19,7 @@ export default function Hero() {
       window.open(
         `${process.env.NEXT_PUBLIC_APP_URL}/buildCompany?name=${companyName}`,
         "_blank",
-        "noopener,noreferrer"
+        "noopener,noreferrer",
       );
     else inputRef.current.focus();
   };
@@ -27,6 +27,8 @@ export default function Hero() {
   const handleChange = (e) => {
     setCompanyName(e.target.value);
   };
+
+  const showConceptualizationButton = false;
 
   return (
     <section
@@ -59,9 +61,11 @@ export default function Hero() {
               >
                 Crear empresa
               </button>
-              <button className="bg-white text-primary px-10 py-2 border-primary border rounded-full cursor-pointer hover:bg-primary hover:text-white text-center">
-                Conceptualizar idea
-              </button>
+              {showConceptualizationButton && (
+                <button className="bg-white text-primary px-10 py-2 border-primary border rounded-full cursor-pointer hover:bg-primary hover:text-white text-center">
+                  Conceptualizar idea
+                </button>
+              )}
             </div>
           </div>
           <div></div>
