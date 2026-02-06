@@ -28,7 +28,7 @@ export default function Hero() {
     setCompanyName(e.target.value);
   };
 
-  const showConceptualizationButton = false;
+  const showConceptualizationButton = true;
 
   return (
     <section
@@ -62,7 +62,16 @@ export default function Hero() {
                 Crear empresa
               </button>
               {showConceptualizationButton && (
-                <button className="bg-white text-primary px-10 py-2 border-primary border rounded-full cursor-pointer hover:bg-primary hover:text-white text-center">
+                <button
+                  onClick={() => {
+                    window.open(
+                      `${process.env.NEXT_PUBLIC_APP_URL}/start-conceptualization`,
+                      "_blank",
+                      "noopener,noreferrer",
+                    );
+                  }}
+                  className="bg-white text-primary px-10 py-2 border-primary border rounded-full cursor-pointer hover:bg-primary hover:text-white text-center"
+                >
                   Conceptualizar idea
                 </button>
               )}
