@@ -40,8 +40,8 @@ const DropdownMenu = forwardRef((props, ref) => {
       icon: "/images/menu/iconamoon_email.svg",
     },
     {
-      text: "IA Predigtiva",
-      link: "/path",
+      text: "IA predictiva",
+      link: "/ia-predictiva",
       icon: "/images/menu/streamline_artificial-intelligence-spark.svg",
     },
   ];
